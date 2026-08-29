@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Resource Booking System
 
 A RESTful **Resource Booking System** built with Spring Boot 3 / Java 17, securing all
@@ -282,3 +283,7 @@ correctly without needing a real MySQL/PostgreSQL instance.
    populates `{{adminToken}}` / `{{userToken}}`.
 3. Run any other request; the collection already wires the right token into each
    request's `Authorization` header.
+=======
+# backend-developer-as-final-71075-parth
+Final Project Assignment - This repository contains the complete final project code and documentation.
+>>>>>>> 9ee840bfd5d0223e0ca9af63816b5c19100c1866
